@@ -1,0 +1,20 @@
+# Rust build artifacts
+/target
+
+# Test outputs
+/tests/out/
+/tests/data/*.vk6
+/tests/data/*.vk7
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.uv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
