@@ -8,7 +8,7 @@ documentation = "https://docs.rs/read-vk6"
 repository = "https://github.com/beneficial01/read-vk6"
 license = "MIT"
 keywords = ["keyence", "microscopy", "vk6", "surface", "confocal"]
-categories = ["science", "parser"]
+categories = ["science"]
 readme = "README.md"
 exclude = [
     "tests/data/*.vk6",
